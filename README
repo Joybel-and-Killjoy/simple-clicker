@@ -1,0 +1,28 @@
+Button Clicker
+
+A super simple JavaScript project to practice DOM manipulation and event handling.
+
+Features:
+
+Counts how many times the button is clicked.
+Reset button sets the count back to zero.
+Counter text changes color (black when counting, red when reset).
+
+Built With:
+
+HTML5 for structure
+CSS3 for styling
+JavaScript (Vanilla) for interactivity
+
+What I Learned:
+
+How to use getElementById to grab elements from the DOM.
+How to attach click event listeners to buttons.
+How to update text content dynamically with .textContent.
+How to avoid repeating code using a helper function.
+
+Future Ideas:
+
+Save the click count in LocalStorage so it stays after refresh.
+Add milestone messages (“10 clicks reached!”).
+Add sound effects or animations for extra fun.
